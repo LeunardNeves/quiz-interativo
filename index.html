@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Interativo</title>
+  <link rel="stylesheet" href="estilo.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Quiz Interativo</h1>
+
+    <!-- Tela de boas-vindas -->
+    <div id="start-screen">
+      <p>Digite seu nome para começar:</p>
+      <input type="text" id="username" placeholder="Seu nome" />
+      <button id="start-btn">Iniciar Quiz</button>
+    </div>
+
+    <!-- Tela das perguntas -->
+    <div id="quiz-container" class="hidden">
+      <h2 id="question"></h2>
+      <div id="options"></div>
+      <button id="next-btn" class="hidden">Próxima</button>
+    </div>
+
+    <!-- Tela de resultados -->
+    <div id="result-container" class="hidden">
+      <h2>Resultado Final</h2>
+      <p id="user-result"></p>
+      <canvas id="resultChart" width="200" height="200"></canvas>
+      <button id="restart-btn">Refazer Quiz</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
